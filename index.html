@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Website with JavaScript</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background: #f4f4f4;
+        }
+        header {
+            background: #333;
+            color: white;
+            padding: 10px 20px;
+            text-align: center;
+        }
+        main {
+            margin-top: 20px;
+        }
+        #message {
+            margin-top: 15px;
+            font-weight: bold;
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Welcome to My Website</h1>
+    </header>
+
+    <main>
+        <p>This is a basic HTML page with JavaScript included.</p>
+
+        <button id="btn">Click me</button>
+        <p id="message"></p>
+    </main>
+
+    <script>
+        // JavaScript code
+        document.getElementById("btn").addEventListener("click", function () {
+            document.getElementById("message").textContent = "You clicked the button!";
+            console.log("Button was clicked");
+        });
+    </script>
+</body>
+</html>
+
